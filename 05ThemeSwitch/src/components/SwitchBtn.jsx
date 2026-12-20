@@ -2,16 +2,22 @@ import React from 'react'
 import useTheme from '../context/theme'
 
 function SwitchBtn() {
-   const {themeMode,lightMode,darkMode} = useTheme();
-   const onChangeHandler=(e)=>{
-    const modeStatus = e.currentTarget.checked;
-    if(modeStatus){
-        darkMode()
+
+  const {themeMode,lightMode,darkMode}= useTheme()
+
+  const onChangeHandler=(e)=>{
+    debugger;
+    console.log(e)
+    const checkStatus = e.currentTarget.checked
+    if(checkStatus){
+      darkMode()
     }
-    else{
-        lightMode()
+    else{  
+      lightMode()
     }
-   }
+    
+  }
+  
   return (
     <label className="relative inline-flex items-center cursor-pointer">
             <input
