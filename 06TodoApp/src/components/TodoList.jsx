@@ -5,7 +5,7 @@ function TodoList({ todo }) {
 
     const {todos,updateTodo,deleteTodo,completeTodo}=useTodo()
     const [isEditable,setIsEditable] =useState(false)
-    const [todoTitle,setTitodoTitle] =useState(todo.todo);
+    const [todoTitle,setTodoTitle] =useState(todo.todo);
 
     const onEdit = () =>{
         updateTodo(todo.id,{...todo, todo:todoTitle});
@@ -39,7 +39,7 @@ function TodoList({ todo }) {
                 ${todo.isComplete?"line-through":""}
                 `}
                 value={todoTitle}
-                onChange={(e)=>setTitodoTitle(e.target.value)}
+                onChange={(e)=>setTodoTitle(e.target.value)}
                 readOnly={!isEditable}
             />
             {/* Edit, Save Button */}
